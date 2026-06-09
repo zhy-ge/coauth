@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-04-14T14:45:31.864719",
+  "random_seed": 42,
+  "negative_ratio": 1.0,
+  "negative_strategy": "random",
+  "datasets": {
+    "train_2010_2018_test_2019": {
+      "train_years": "2010-2018",
+      "test_year": 2019,
+      "train_nodes": 10794,
+      "train_edges": 24846,
+      "new_edges": 19074,
+      "sample_set_num": 30,
+      "positive_samples": 291,
+      "negative_samples": 291,
+      "total_samples": 582,
+      "output_dir": "data/iiot/20260414/train_2010_2018_test_2019"
+    },
+    "train_2010_2019_test_2020": {
+      "train_years": "2010-2019",
+      "test_year": 2020,
+      "train_nodes": 18671,
+      "train_edges": 43920,
+      "new_edges": 24096,
+      "sample_set_num": 30,
+      "positive_samples": 671,
+      "negative_samples": 671,
+      "total_samples": 1342,
+      "output_dir": "data/iiot/20260414/train_2010_2019_test_2020"
+    },
+    "train_2010_2020_test_2021": {
+      "train_years": "2010-2020",
+      "test_year": 2021,
+      "train_nodes": 27770,
+      "train_edges": 68016,
+      "new_edges": 30506,
+      "sample_set_num": 30,
+      "positive_samples": 1018,
+      "negative_samples": 1018,
+      "total_samples": 2036,
+      "output_dir": "data/iiot/20260414/train_2010_2020_test_2021"
+    },
+    "train_2010_2021_test_2022": {
+      "train_years": "2010-2021",
+      "test_year": 2022,
+      "train_nodes": 38490,
+      "train_edges": 98522,
+      "new_edges": 34857,
+      "sample_set_num": 30,
+      "positive_samples": 1540,
+      "negative_samples": 1540,
+      "total_samples": 3080,
+      "output_dir": "data/iiot/20260414/train_2010_2021_test_2022"
+    },
+    "train_2010_2022_test_2023": {
+      "train_years": "2010-2022",
+      "test_year": 2023,
+      "train_nodes": 50144,
+      "train_edges": 133379,
+      "new_edges": 29197,
+      "sample_set_num": 30,
+      "positive_samples": 1720,
+      "negative_samples": 1720,
+      "total_samples": 3440,
+      "output_dir": "data/iiot/20260414/train_2010_2022_test_2023"
+    },
+    "train_2010_2023_test_2024": {
+      "train_years": "2010-2023",
+      "test_year": 2024,
+      "train_nodes": 59826,
+      "train_edges": 162576,
+      "new_edges": 40235,
+      "sample_set_num": 30,
+      "positive_samples": 1666,
+      "negative_samples": 1666,
+      "total_samples": 3332,
+      "output_dir": "data/iiot/20260414/train_2010_2023_test_2024"
+    },
+    "train_2010_2024_test_2025": {
+      "train_years": "2010-2024",
+      "test_year": 2025,
+      "train_nodes": 71420,
+      "train_edges": 202811,
+      "new_edges": 31042,
+      "sample_set_num": 30,
+      "positive_samples": 1579,
+      "negative_samples": 1579,
+      "total_samples": 3158,
+      "output_dir": "data/iiot/20260414/train_2010_2024_test_2025"
+    }
+  }
+}
